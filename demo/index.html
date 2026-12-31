@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-mode="quiet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>One booking · OpenClaw case study</title>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./app.css">
+  <script src="./state-machine.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <h1>One booking</h1>
+      <span class="tag tag--running">Simulation</span>
+    </header>
+    <p class="intro">Book a 30-minute design review. See what happens when the calendar saves the meeting but the reply goes missing.</p>
+
+    <section class="journey" aria-labelledby="journey-heading">
+      <div class="journey-head">
+        <h2 id="journey-heading">What comes back?</h2>
+        <button class="btn--secondary reset" id="reset" type="button">Reset</button>
+      </div>
+      <div class="journey-options" role="group" aria-label="Booking journey">
+        <button type="button" class="journey-button" id="normal-journey" aria-pressed="true">Normal receipt</button>
+        <button type="button" class="journey-button btn--secondary" id="recovery-journey" aria-pressed="false">Receipt goes missing</button>
+      </div>
+      <p class="hint" id="journey-note">The provider returns a receipt after one simulated write.</p>
+    </section>
+
+    <section class="slot-section" aria-labelledby="slots-heading">
+      <h2 id="slots-heading">Find a time</h2>
+      <p class="section-copy">Changing the time cancels any earlier approval.</p>
+      <div class="slots" id="slots" role="group" aria-label="Available appointment times"></div>
+    </section>
+
+    <section class="card card--lifted action-card" aria-labelledby="action-heading">
+      <div class="action-top">
+        <h2 id="action-heading">Review the booking</h2>
+        <span id="approval-tag" class="tag">Choose a time</span>
+      </div>
+      <dl class="action-summary" id="action-summary"></dl>
+      <details class="action-json" id="action-details">
+        <summary>Booking details</summary>
+        <pre id="action-json"></pre>
+      </details>
+      <div class="actions" id="approval-controls">
+        <button type="button" id="approve" disabled>Approve this action</button>
+      </div>
+      <p class="hint" id="approval-note" aria-live="polite"></p>
+    </section>
+
+    <section class="result-section" aria-labelledby="result-heading">
+      <div class="result-head">
+        <h2 id="result-heading">Booking result</h2>
+        <span class="tag" id="result-tag">Not sent</span>
+      </div>
+      <p class="section-copy" id="result-copy">Approve a time to enable booking.</p>
+      <div class="actions" id="submit-controls">
+        <button type="button" id="submit" disabled>Create booking in demo calendar</button>
+      </div>
+      <div class="receipt" id="receipt" hidden></div>
+      <div class="recovery" id="recovery" hidden>
+        <h3>Check before retrying</h3>
+        <p>The calendar may already hold the event. Check before you try again.</p>
+        <div class="actions">
+          <button type="button" class="btn--secondary" id="retry">Try to book again</button>
+          <button type="button" id="reconcile">Check the calendar</button>
+        </div>
+      </div>
+      <p class="hint" id="result-note" aria-live="polite"></p>
+    </section>
+
+    <section class="evidence-section" aria-labelledby="evidence-heading">
+      <div class="result-head">
+        <h2 id="evidence-heading">Booking record</h2>
+        <span class="tag" id="evidence-tag">No write yet</span>
+      </div>
+      <dl class="evidence" id="evidence"></dl>
+    </section>
+
+    <footer class="footer">
+      This example uses invented appointments and an in-memory calendar. Reload to start again.
+    </footer>
+  </main>
+</body>
+</html>
