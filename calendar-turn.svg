@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="687" viewBox="0 0 800 687" role="img" aria-labelledby="title desc">
+<title id="title">One calendar turn, from request to receipt</title>
+<desc id="desc">Read the calendar first. The user approves the proposed half hour. Only then does the tool record an attempt, create the event and return confirmation.</desc>
+<rect width="800" height="687" rx="18" fill="#f4f7fb"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="12" y="18" width="164" height="46" rx="10" fill="#142d48" stroke="none" stroke-width="1.5"/>
+<text x="94" y="47" fill="white" font-weight="700" font-size="17">App</text>
+<path d="M94 66 V664" fill="none" stroke="#b4c3d5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="212" y="18" width="164" height="46" rx="10" fill="#142d48" stroke="none" stroke-width="1.5"/>
+<text x="294" y="47" fill="white" font-weight="700" font-size="17">Assistant + tools</text>
+<path d="M294 66 V664" fill="none" stroke="#b4c3d5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="424" y="18" width="164" height="46" rx="10" fill="#142d48" stroke="none" stroke-width="1.5"/>
+<text x="506" y="47" fill="white" font-weight="700" font-size="17">Register</text>
+<path d="M506 66 V664" fill="none" stroke="#b4c3d5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="624" y="18" width="164" height="46" rx="10" fill="#142d48" stroke="none" stroke-width="1.5"/>
+<text x="706" y="47" fill="white" font-weight="700" font-size="17">Calendar</text>
+<path d="M706 66 V664" fill="none" stroke="#b4c3d5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M94 108 H294" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(294 108) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="99" fill="#142d48" font-weight="600" font-size="16">Find a Friday slot</text>
+<path d="M294 155 H706" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(706 155) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="129" width="210" height="21" rx="2" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<text x="500" y="146" fill="#142d48" font-weight="600" font-size="16">Check availability</text>
+<path d="M706 202 H294" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="5 5"/>
+<path transform="translate(294 202) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="176" width="210" height="21" rx="2" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<text x="500" y="193" fill="#142d48" font-weight="600" font-size="16">Free from 14:00 to 15:00</text>
+<path d="M294 249 H506" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(506 249) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="240" fill="#142d48" font-weight="600" font-size="16">Propose 14:00–14:30</text>
+<path d="M294 296 H94" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="5 5"/>
+<path transform="translate(94 296) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="287" fill="#142d48" font-weight="600" font-size="16">Show proposal</text>
+<rect x="28" y="319" width="744" height="58" rx="10" fill="#d8f4ec" stroke="none" stroke-width="1.5"/>
+<path d="M94 363 H506" fill="none" stroke="#006658" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(506 363) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#006658" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="354" fill="#142d48" font-weight="600" font-size="16">Approve this time and event</text>
+<text x="653" y="354" fill="#006658" font-weight="700" font-size="16">User decision</text>
+<path d="M94 422 H294" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(294 422) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="413" fill="#142d48" font-weight="600" font-size="16">Continue with booking</text>
+<path d="M294 469 H506" fill="none" stroke="#006658" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(506 469) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#006658" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="460" fill="#142d48" font-weight="600" font-size="16">Log approved attempt</text>
+<path d="M294 516 H706" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(706 516) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="490" width="210" height="21" rx="2" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<text x="500" y="507" fill="#142d48" font-weight="600" font-size="16">Create the calendar event</text>
+<path d="M706 563 H294" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="5 5"/>
+<path transform="translate(294 563) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="537" width="210" height="21" rx="2" fill="#f4f7fb" stroke="none" stroke-width="1.5"/>
+<text x="500" y="554" fill="#142d48" font-weight="600" font-size="16">Return event ID</text>
+<path d="M294 610 H506" fill="none" stroke="#006658" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(506 610) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#006658" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="601" fill="#142d48" font-weight="600" font-size="16">Record success</text>
+<path d="M294 657 H94" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="5 5"/>
+<path transform="translate(94 657) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="194" y="648" fill="#142d48" font-weight="600" font-size="16">Confirm booking</text>
+</g>
+</svg>

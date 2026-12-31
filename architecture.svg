@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="398" viewBox="0 0 800 398" role="img" aria-labelledby="title desc">
+<title id="title">How Black Box Spine fits together</title>
+<desc id="desc">The app talks to OpenClaw. The model requests calls and tools check approval in the register. Scheduled jobs can also reach services. Traces follow turns and health checks watch jobs.</desc>
+<rect width="800" height="398" rx="18" fill="#f4f7fb"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="26" y="26" width="212" height="84" rx="12" fill="#e4edff" stroke="#9db9e8" stroke-width="1.5"/>
+<text x="132" y="65" fill="#1954b2" font-weight="700" font-size="20">App</text>
+<text x="132" y="89" fill="#274d84" font-weight="400" font-size="15">Ask and review</text>
+<rect x="294" y="26" width="212" height="84" rx="12" fill="#1954b2" stroke="#1954b2" stroke-width="1.5"/>
+<text x="400" y="65" fill="white" font-weight="700" font-size="20">OpenClaw</text>
+<text x="400" y="89" fill="#e8f2ff" font-weight="400" font-size="15">Run and trace the turn</text>
+<rect x="562" y="26" width="212" height="84" rx="12" fill="white" stroke="#c1cedc" stroke-width="1.5"/>
+<text x="668" y="65" fill="#142d48" font-weight="700" font-size="20">Language model</text>
+<text x="668" y="89" fill="#425b71" font-weight="400" font-size="15">Choose the next step</text>
+<rect x="26" y="157" width="212" height="84" rx="12" fill="#d8f4ec" stroke="#88c6b6" stroke-width="1.5"/>
+<text x="132" y="196" fill="#006658" font-weight="700" font-size="20">Action register</text>
+<text x="132" y="220" fill="#13594e" font-weight="400" font-size="15">Verify the approval</text>
+<rect x="294" y="157" width="212" height="84" rx="12" fill="white" stroke="#c1cedc" stroke-width="1.5"/>
+<text x="400" y="196" fill="#142d48" font-weight="700" font-size="20">Tools</text>
+<text x="400" y="220" fill="#425b71" font-weight="400" font-size="15">Read or act</text>
+<rect x="562" y="157" width="212" height="84" rx="12" fill="#e4edff" stroke="#9db9e8" stroke-width="1.5"/>
+<text x="668" y="196" fill="#1954b2" font-weight="700" font-size="20">Services</text>
+<text x="668" y="220" fill="#274d84" font-weight="400" font-size="15">Calendar, tasks, notes</text>
+<rect x="26" y="288" width="212" height="84" rx="12" fill="white" stroke="#c1cedc" stroke-width="1.5"/>
+<text x="132" y="327" fill="#142d48" font-weight="700" font-size="20">Health checks</text>
+<text x="132" y="351" fill="#425b71" font-weight="400" font-size="15">Detect missed runs</text>
+<rect x="294" y="288" width="212" height="84" rx="12" fill="white" stroke="#c1cedc" stroke-width="1.5"/>
+<text x="400" y="327" fill="#142d48" font-weight="700" font-size="20">Job runner</text>
+<text x="400" y="351" fill="#425b71" font-weight="400" font-size="15">Run scheduled work</text>
+<rect x="562" y="288" width="212" height="84" rx="12" fill="#e4edff" stroke="#9db9e8" stroke-width="1.5"/>
+<text x="668" y="327" fill="#1954b2" font-weight="700" font-size="20">Scheduler</text>
+<text x="668" y="351" fill="#274d84" font-weight="400" font-size="15">Start a job</text>
+<path d="M245 68 H287" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(287 68) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(245 68) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M513 68 H555" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(555 68) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(513 68) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400 117 V150" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(400 150) rotate(90)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245 199 H287" fill="none" stroke="#006658" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(287 199) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#006658" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(245 199) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#006658" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M513 199 H555" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(555 199) rotate(0)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(513 199) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M555 330 H513" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(513 330) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M287 330 H245" fill="none" stroke="#587187" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="5 5"/>
+<path transform="translate(245 330) rotate(180)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#587187" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460 282 V274 Q460 264 470 264 H597 Q607 264 607 254 V248" fill="none" stroke="#1954b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path transform="translate(607 248) rotate(-90)" d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#1954b2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
